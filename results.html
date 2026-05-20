@@ -120,6 +120,8 @@ footer a{color:var(--teal);text-decoration:none;}
     <button class="match-tab" onclick="showPanel('br2',this)">Bora vs Rheggie · G2</button>
     <button class="match-tab" onclick="showPanel('aw1',this)">Arelite vs Wicked · G1</button>
     <button class="match-tab" onclick="showPanel('aw2',this)">Arelite vs Wicked · G2</button>
+    <button class="match-tab" onclick="showPanel('ar1',this)">Arelite vs Rheggie · G1</button>
+    <button class="match-tab" onclick="showPanel('ar2',this)">Arelite vs Rheggie · G2</button>
   </div>
 
   <!-- ══ OVERALL ══ -->
@@ -198,81 +200,94 @@ footer a{color:var(--teal);text-decoration:none;}
         </div>
         <div style="font-size:.65rem;color:var(--arelite);margin-top:.4rem;">🏆 Arelite win the series 2–0</div>
       </div>
+      <div class="series-card" style="--c1:var(--arelite);--c2:var(--rheggie)">
+        <div style="font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text3);margin-bottom:.5rem;">Monday 18th May · Game 1 + Game 2</div>
+        <div style="font-family:'Cinzel Decorative',cursive;font-size:1rem;margin-bottom:.7rem;">Arelite vs Rheggie</div>
+        <div style="display:flex;gap:1.5rem;align-items:center;margin-bottom:.4rem;">
+          <div style="text-align:center;">
+            <div style="color:var(--arelite);font-family:'Cinzel',serif;font-size:1.8rem;font-weight:700;line-height:1;">2</div>
+            <div style="font-family:'Cinzel Decorative',cursive;font-size:.62rem;color:var(--arelite);">Arelite</div>
+            <div style="font-size:.58rem;color:var(--text3);">Won G1 · Won G2</div>
+          </div>
+          <div style="color:var(--text3);font-family:'Cinzel',serif;font-size:1.2rem;">—</div>
+          <div style="text-align:center;">
+            <div style="color:var(--rheggie);font-family:'Cinzel',serif;font-size:1.8rem;font-weight:700;line-height:1;">0</div>
+            <div style="font-family:'Cinzel Decorative',cursive;font-size:.62rem;color:var(--rheggie);">Rheggie</div>
+            <div style="font-size:.58rem;color:var(--text3);">&nbsp;</div>
+          </div>
+        </div>
+        <div style="font-size:.65rem;color:var(--arelite);margin-top:.4rem;">🏆 Arelite win the series 2–0</div>
+      </div>
     </div>
 
     <div class="section-title"><span>📊</span> Overall Tournament Leaders</div>
     <div class="overall-top">
       <div class="stat-block" style="--accent:var(--red)">
         <div class="stat-block-title">🗡 Top Kills</div>
-        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">IIIIIII</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">249</span></div>
-        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">AFKy</div><div class="stat-guild">RA山R · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:94%"></div></div><span class="stat-val">233</span></div>
-        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">尸ho</div><div class="stat-guild">Undercooked · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:90%"></div></div><span class="stat-val">225</span></div>
-        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">Delirax</div><div class="stat-guild">Unhinged肉 · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:90%"></div></div><span class="stat-val">223</span></div>
-        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">edmun</div><div class="stat-guild">ICE · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:85%"></div></div><span class="stat-val">211</span></div>
-        <div class="stat-row"><span class="stat-pos">6</span><div class="stat-info"><div class="stat-name">TechnoDroid</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:84%"></div></div><span class="stat-val">209</span></div>
-        <div class="stat-row"><span class="stat-pos">7</span><div class="stat-info"><div class="stat-name">豆犬</div><div class="stat-guild">Boba Tea · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:76%"></div></div><span class="stat-val">189</span></div>
-        <div class="stat-row"><span class="stat-pos">8</span><div class="stat-info"><div class="stat-name">Jharol</div><div class="stat-guild">Ma Vontade · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:74%"></div></div><span class="stat-val">184</span></div>
-        <div class="stat-row"><span class="stat-pos">9</span><div class="stat-info"><div class="stat-name">CosmicBrisket</div><div class="stat-guild">ICE · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:72%"></div></div><span class="stat-val">180</span></div>
-        <div class="stat-row"><span class="stat-pos">10</span><div class="stat-info"><div class="stat-name">be</div><div class="stat-guild">ICE · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:68%"></div></div><span class="stat-val">169</span></div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">IIIIII</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">317</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">尸ho</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:99%"></div></div><span class="stat-val">316</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">AFKy</div><div class="stat-guild">RAшR · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:99%"></div></div><span class="stat-val">316</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">Delirax</div><div class="stat-guild">Unhinged肉 · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:96%"></div></div><span class="stat-val">307</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">皇狼I</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:82%"></div></div><span class="stat-val">262</span></div>
+        <div class="stat-row"><span class="stat-pos">6</span><div class="stat-info"><div class="stat-name">豆犬</div><div class="stat-guild">Boba Tea · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:79%"></div></div><span class="stat-val">253</span></div>
+        <div class="stat-row"><span class="stat-pos">7</span><div class="stat-info"><div class="stat-name">CosmicBrisket</div><div class="stat-guild">ICE · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:79%"></div></div><span class="stat-val">251</span></div>
+        <div class="stat-row"><span class="stat-pos">8</span><div class="stat-info"><div class="stat-name">TechnoDroid</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:78%"></div></div><span class="stat-val">250</span></div>
+        <div class="stat-row"><span class="stat-pos">9</span><div class="stat-info"><div class="stat-name">fruitlooops</div><div class="stat-guild">ICE · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:74%"></div></div><span class="stat-val">236</span></div>
+        <div class="stat-row"><span class="stat-pos">10</span><div class="stat-info"><div class="stat-name">McLovinッ</div><div class="stat-guild">JAILEDシ · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:69%"></div></div><span class="stat-val">221</span></div>
       </div>
-
       <div class="stat-block" style="--accent:var(--teal)">
         <div class="stat-block-title">🤝 Top Assists</div>
-        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">Delirax</div><div class="stat-guild">Unhinged肉 · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">476</span></div>
-        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">尸ho</div><div class="stat-guild">Undercooked · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:99%"></div></div><span class="stat-val">471</span></div>
-        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">AFKy</div><div class="stat-guild">RA山R · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:96%"></div></div><span class="stat-val">456</span></div>
-        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">·Flaviz</div><div class="stat-guild">Ma Vontade · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:88%"></div></div><span class="stat-val">418</span></div>
-        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">be</div><div class="stat-guild">ICE · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:87%"></div></div><span class="stat-val">414</span></div>
-        <div class="stat-row"><span class="stat-pos">6</span><div class="stat-info"><div class="stat-name">IIIIIII</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:85%"></div></div><span class="stat-val">405</span></div>
-        <div class="stat-row"><span class="stat-pos">7</span><div class="stat-info"><div class="stat-name">nightghost1</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:82%"></div></div><span class="stat-val">391</span></div>
-        <div class="stat-row"><span class="stat-pos">8</span><div class="stat-info"><div class="stat-name">Revioli</div><div class="stat-guild">Undercooked · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:81%"></div></div><span class="stat-val">384</span></div>
-        <div class="stat-row"><span class="stat-pos">9</span><div class="stat-info"><div class="stat-name">McLovinッ</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:80%"></div></div><span class="stat-val">382</span></div>
-        <div class="stat-row"><span class="stat-pos">10</span><div class="stat-info"><div class="stat-name">TechnoDroid</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:78%"></div></div><span class="stat-val">373</span></div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">Delirax</div><div class="stat-guild">Unhinged肉 · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">695</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">AFKy</div><div class="stat-guild">RAшR · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:95%"></div></div><span class="stat-val">660</span></div>
+        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">尸ho</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:94%"></div></div><span class="stat-val">656</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">IIIIII</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:82%"></div></div><span class="stat-val">571</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">McLovinッ</div><div class="stat-guild">JAILEDシ · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:80%"></div></div><span class="stat-val">561</span></div>
+        <div class="stat-row"><span class="stat-pos">6</span><div class="stat-info"><div class="stat-name">nightghost1</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:76%"></div></div><span class="stat-val">532</span></div>
+        <div class="stat-row"><span class="stat-pos">7</span><div class="stat-info"><div class="stat-name">fruitlooops</div><div class="stat-guild">ICE · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:70%"></div></div><span class="stat-val">487</span></div>
+        <div class="stat-row"><span class="stat-pos">8</span><div class="stat-info"><div class="stat-name">TechnoDroid</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:68%"></div></div><span class="stat-val">476</span></div>
+        <div class="stat-row"><span class="stat-pos">9</span><div class="stat-info"><div class="stat-name">Justin</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:68%"></div></div><span class="stat-val">474</span></div>
+        <div class="stat-row"><span class="stat-pos">10</span><div class="stat-info"><div class="stat-name">Revioli</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:68%"></div></div><span class="stat-val">473</span></div>
       </div>
-
       <div class="stat-block" style="--accent:var(--orange)">
         <div class="stat-block-title">💥 Top Damage Dealt</div>
-        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">IIIIIII</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">18.9M</span></div>
-        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">edmun</div><div class="stat-guild">ICE · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:99%"></div></div><span class="stat-val">18.7M</span></div>
-        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">尸ho</div><div class="stat-guild">Undercooked · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:86%"></div></div><span class="stat-val">16.3M</span></div>
-        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">Earthquake</div><div class="stat-guild">Undercooked · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:85%"></div></div><span class="stat-val">16.1M</span></div>
-        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">Delirax</div><div class="stat-guild">Unhinged肉 · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:82%"></div></div><span class="stat-val">15.4M</span></div>
-        <div class="stat-row"><span class="stat-pos">6</span><div class="stat-info"><div class="stat-name">be</div><div class="stat-guild">ICE · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:79%"></div></div><span class="stat-val">14.9M</span></div>
-        <div class="stat-row"><span class="stat-pos">7</span><div class="stat-info"><div class="stat-name">Nathias</div><div class="stat-guild">JAILEDシ · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:78%"></div></div><span class="stat-val">14.8M</span></div>
-        <div class="stat-row"><span class="stat-pos">8</span><div class="stat-info"><div class="stat-name">AFKy</div><div class="stat-guild">RA山R · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:76%"></div></div><span class="stat-val">14.4M</span></div>
-        <div class="stat-row"><span class="stat-pos">9</span><div class="stat-info"><div class="stat-name">Jharol</div><div class="stat-guild">Ma Vontade · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:73%"></div></div><span class="stat-val">13.8M</span></div>
-        <div class="stat-row"><span class="stat-pos">10</span><div class="stat-info"><div class="stat-name">Biniツ</div><div class="stat-guild">BackShotz骨 · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:72%"></div></div><span class="stat-val">13.7M</span></div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">IIIIII</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">26.4M</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">尸ho</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:94%"></div></div><span class="stat-val">25.1M</span></div>
+        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">Delirax</div><div class="stat-guild">Unhinged肉 · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:87%"></div></div><span class="stat-val">23.0M</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">皇狼I</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:82%"></div></div><span class="stat-val">21.7M</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">AFKy</div><div class="stat-guild">RAшR · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:81%"></div></div><span class="stat-val">21.5M</span></div>
+        <div class="stat-row"><span class="stat-pos">6</span><div class="stat-info"><div class="stat-name">McLovinッ</div><div class="stat-guild">JAILEDシ · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:77%"></div></div><span class="stat-val">20.4M</span></div>
+        <div class="stat-row"><span class="stat-pos">7</span><div class="stat-info"><div class="stat-name">nightghost1</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:74%"></div></div><span class="stat-val">19.7M</span></div>
+        <div class="stat-row"><span class="stat-pos">8</span><div class="stat-info"><div class="stat-name">fruitlooops</div><div class="stat-guild">ICE · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:72%"></div></div><span class="stat-val">19.1M</span></div>
+        <div class="stat-row"><span class="stat-pos">9</span><div class="stat-info"><div class="stat-name">edmun</div><div class="stat-guild">ICE · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:70%"></div></div><span class="stat-val">18.7M</span></div>
+        <div class="stat-row"><span class="stat-pos">10</span><div class="stat-info"><div class="stat-name">TechnoDroid</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:67%"></div></div><span class="stat-val">17.9M</span></div>
       </div>
-
       <div class="stat-block" style="--accent:var(--green)">
         <div class="stat-block-title">💚 Top Healing</div>
-        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">xSouless</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">16.2M</span></div>
-        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">apgonzo</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:69%"></div></div><span class="stat-val">11.2M</span></div>
-        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">Jalinss</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:68%"></div></div><span class="stat-val">11.0M</span></div>
-        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">Rosie·</div><div class="stat-guild">MILK° · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:67%"></div></div><span class="stat-val">10.9M</span></div>
-        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">Selumii</div><div class="stat-guild">Unhinged肉 · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:64%"></div></div><span class="stat-val">10.4M</span></div>
-        <div class="stat-row"><span class="stat-pos">6</span><div class="stat-info"><div class="stat-name">Greeto</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:63%"></div></div><span class="stat-val">10.2M</span></div>
-        <div class="stat-row"><span class="stat-pos">7</span><div class="stat-info"><div class="stat-name">Zyrwolf</div><div class="stat-guild">Bubble blowers · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:59%"></div></div><span class="stat-val">9.5M</span></div>
-        <div class="stat-row"><span class="stat-pos">8</span><div class="stat-info"><div class="stat-name">Marruh</div><div class="stat-guild">Ma Vontade · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:55%"></div></div><span class="stat-val">8.9M</span></div>
-        <div class="stat-row"><span class="stat-pos">9</span><div class="stat-info"><div class="stat-name">Krul</div><div class="stat-guild">Ma Vontade · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:54%"></div></div><span class="stat-val">8.8M</span></div>
-        <div class="stat-row"><span class="stat-pos">10</span><div class="stat-info"><div class="stat-name">Mgmt</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:53%"></div></div><span class="stat-val">8.6M</span></div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">xSouless</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">24.9M</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">apgonzo</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:67%"></div></div><span class="stat-val">16.9M</span></div>
+        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">Jalinss</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:67%"></div></div><span class="stat-val">16.9M</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">Greeto</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:56%"></div></div><span class="stat-val">14.2M</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">Zyrwolf</div><div class="stat-guild">Bubble blowers · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:55%"></div></div><span class="stat-val">13.8M</span></div>
+        <div class="stat-row"><span class="stat-pos">6</span><div class="stat-info"><div class="stat-name">Marruh</div><div class="stat-guild">Ma Vontade · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:51%"></div></div><span class="stat-val">12.9M</span></div>
+        <div class="stat-row"><span class="stat-pos">7</span><div class="stat-info"><div class="stat-name">EgirlWaifu</div><div class="stat-guild">PUSH · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:49%"></div></div><span class="stat-val">12.3M</span></div>
+        <div class="stat-row"><span class="stat-pos">8</span><div class="stat-info"><div class="stat-name">narlynar</div><div class="stat-guild">Undercooked · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:49%"></div></div><span class="stat-val">12.3M</span></div>
+        <div class="stat-row"><span class="stat-pos">9</span><div class="stat-info"><div class="stat-name">ShiFood</div><div class="stat-guild">Undercooked · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:46%"></div></div><span class="stat-val">11.6M</span></div>
+        <div class="stat-row"><span class="stat-pos">10</span><div class="stat-info"><div class="stat-name">Dioxin</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:45%"></div></div><span class="stat-val">11.5M</span></div>
       </div>
-
       <div class="stat-block" style="--accent:var(--blue)">
         <div class="stat-block-title">🛡 Top Damage Taken</div>
-        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">nightghost1</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">10.1M</span></div>
-        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">Wintrr</div><div class="stat-guild">Undercooked · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:91%"></div></div><span class="stat-val">9.2M</span></div>
-        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">be</div><div class="stat-guild">ICE · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:80%"></div></div><span class="stat-val">8.1M</span></div>
-        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">Revioli</div><div class="stat-guild">Undercooked · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:78%"></div></div><span class="stat-val">7.8M</span></div>
-        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">Paella</div><div class="stat-guild">Undercooked · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:77%"></div></div><span class="stat-val">7.8M</span></div>
-        <div class="stat-row"><span class="stat-pos">6</span><div class="stat-info"><div class="stat-name">eeiv</div><div class="stat-guild">JAILEDシ · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:74%"></div></div><span class="stat-val">7.4M</span></div>
-        <div class="stat-row"><span class="stat-pos">7</span><div class="stat-info"><div class="stat-name">Vietnam</div><div class="stat-guild">Melancholy · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:73%"></div></div><span class="stat-val">7.4M</span></div>
-        <div class="stat-row"><span class="stat-pos">8</span><div class="stat-info"><div class="stat-name">Margheritaa</div><div class="stat-guild">Undercooked · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:72%"></div></div><span class="stat-val">7.3M</span></div>
-        <div class="stat-row"><span class="stat-pos">9</span><div class="stat-info"><div class="stat-name">Nathias</div><div class="stat-guild">JAILEDシ · Wicked</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:69%"></div></div><span class="stat-val">6.9M</span></div>
-        <div class="stat-row"><span class="stat-pos">10</span><div class="stat-info"><div class="stat-name">Jehoo</div><div class="stat-guild">Ma Vontade · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:69%"></div></div><span class="stat-val">6.9M</span></div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">nightghost1</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">16.2M</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">Wintrr</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:90%"></div></div><span class="stat-val">14.7M</span></div>
+        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">Revioli</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:77%"></div></div><span class="stat-val">12.6M</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">Paella</div><div class="stat-guild">Undercooked · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:72%"></div></div><span class="stat-val">11.8M</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">Vietnam</div><div class="stat-guild">Melancholy · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:63%"></div></div><span class="stat-val">10.2M</span></div>
+        <div class="stat-row"><span class="stat-pos">6</span><div class="stat-info"><div class="stat-name">eeiv</div><div class="stat-guild">JAILEDシ · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:62%"></div></div><span class="stat-val">10.2M</span></div>
+        <div class="stat-row"><span class="stat-pos">7</span><div class="stat-info"><div class="stat-name">mars</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:60%"></div></div><span class="stat-val">9.8M</span></div>
+        <div class="stat-row"><span class="stat-pos">8</span><div class="stat-info"><div class="stat-name">RedCamper</div><div class="stat-guild">PUSH · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:59%"></div></div><span class="stat-val">9.6M</span></div>
+        <div class="stat-row"><span class="stat-pos">9</span><div class="stat-info"><div class="stat-name">ChunkyBruhdaツ</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:57%"></div></div><span class="stat-val">9.2M</span></div>
+        <div class="stat-row"><span class="stat-pos">10</span><div class="stat-info"><div class="stat-name">豆犬</div><div class="stat-guild">Boba Tea · Bora</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:56%"></div></div><span class="stat-val">9.1M</span></div>
       </div>
     </div>
-
     <div class="section-title" style="margin-top:2rem;"><span>📋</span> Full Player Stats</div>
     <div style="margin-bottom:.75rem;display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;">
       <span style="font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.1em;color:var(--text3);text-transform:uppercase;">Filter by team:</span>
@@ -718,6 +733,107 @@ footer a{color:var(--teal);text-decoration:none;}
     <div class="table-wrap"><table><thead><tr><th>#</th><th>Weapons</th><th>Guild</th><th>Player</th><th>Kills</th><th>Assists</th><th>Damage</th><th>Taken</th><th>Healing</th></tr></thead><tbody id="aw2-arelite"></tbody></table></div>
     <div class="roster-title">Full Roster — Team Wicked</div>
     <div class="table-wrap"><table><thead><tr><th>#</th><th>Weapons</th><th>Guild</th><th>Player</th><th>Kills</th><th>Assists</th><th>Damage</th><th>Taken</th><th>Healing</th></tr></thead><tbody id="aw2-wicked"></tbody></table></div>
+  </div>
+
+  <!-- ══ ARELITE vs RHEGGIE G1 ══ -->
+
+
+  <!-- ══ ARELITE vs RHEGGIE G1 ══ -->
+  <div class="match-panel" id="panel-ar1">
+    <div class="match-header" style="--c1:var(--arelite);--c2:var(--purple);--c3:var(--rheggie)">
+      <div class="match-meta">Monday 18th May · Game 1 of 2</div>
+      <div class="match-title">Team Arelite vs Team Rheggie</div>
+      <div class="score-row">
+        <div class="score-team">
+          <div class="score-team-name" style="color:var(--arelite)">Team Arelite</div>
+          <div class="score-kills" style="color:var(--arelite)">520</div>
+          <div class="score-label">Total Kills</div>
+          <div class="winner-badge" style="background:rgba(124,111,247,.12);color:var(--arelite);border:1px solid rgba(124,111,247,.3)">🏆 Winner</div>
+        </div>
+        <div class="score-vs">VS</div>
+        <div class="score-team">
+          <div class="score-team-name" style="color:var(--rheggie)">Team Rheggie</div>
+          <div class="score-kills" style="color:var(--rheggie)">434</div>
+          <div class="score-label">Total Kills</div>
+        </div>
+      </div>
+    </div>
+    <div class="match-stats-grid">
+      <div class="stat-block" style="--accent:var(--red)"><div class="stat-block-title">🗡 Top Kills</div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">fruitlooops</div><div class="stat-guild">ICE · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">63</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">议员</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:89%"></div></div><span class="stat-val">56</span></div>
+        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">Pho</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:79%"></div></div><span class="stat-val">50</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">皇狼I</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:73%"></div></div><span class="stat-val">46</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">Delirax</div><div class="stat-guild">Unhinged肉 · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:68%"></div></div><span class="stat-val">43</span></div>
+      </div>
+      <div class="stat-block" style="--accent:var(--orange)"><div class="stat-block-title">💥 Top Damage</div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">fruitlooops</div><div class="stat-guild">ICE · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">5.4M</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">Pho</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:91%"></div></div><span class="stat-val">4.9M</span></div>
+        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">IIIIII</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:83%"></div></div><span class="stat-val">4.5M</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">皇狼I</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:83%"></div></div><span class="stat-val">4.5M</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">nightghost1</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:80%"></div></div><span class="stat-val">4.3M</span></div>
+      </div>
+      <div class="stat-block" style="--accent:var(--green)"><div class="stat-block-title">💚 Top Healing</div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">xSouless</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">5.2M</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">Jalinss</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:66%"></div></div><span class="stat-val">3.4M</span></div>
+        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">apgonzo</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:65%"></div></div><span class="stat-val">3.4M</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">ShiFood</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:57%"></div></div><span class="stat-val">3.0M</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">Dioxin</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:53%"></div></div><span class="stat-val">2.8M</span></div>
+      </div>
+    </div>
+    <div class="roster-title">Full Roster — Team Arelite</div>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>Weapons</th><th>Guild</th><th>Player</th><th>Kills</th><th>Assists</th><th>Damage</th><th>Taken</th><th>Healing</th></tr></thead><tbody id="ar1-arelite"></tbody></table></div>
+    <div class="roster-title">Full Roster — Team Rheggie</div>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>Weapons</th><th>Guild</th><th>Player</th><th>Kills</th><th>Assists</th><th>Damage</th><th>Taken</th><th>Healing</th></tr></thead><tbody id="ar1-rheggie"></tbody></table></div>
+  </div>
+
+  <!-- ══ ARELITE vs RHEGGIE G2 ══ -->
+  <div class="match-panel" id="panel-ar2">
+    <div class="match-header" style="--c1:var(--arelite);--c2:var(--purple);--c3:var(--rheggie)">
+      <div class="match-meta">Monday 18th May · Game 2 of 2</div>
+      <div class="match-title">Team Arelite vs Team Rheggie</div>
+      <div class="score-row">
+        <div class="score-team">
+          <div class="score-team-name" style="color:var(--arelite)">Team Arelite</div>
+          <div class="score-kills" style="color:var(--arelite)">469</div>
+          <div class="score-label">Total Kills</div>
+          <div class="winner-badge" style="background:rgba(124,111,247,.12);color:var(--arelite);border:1px solid rgba(124,111,247,.3)">🏆 Winner</div>
+        </div>
+        <div class="score-vs">VS</div>
+        <div class="score-team">
+          <div class="score-team-name" style="color:var(--rheggie)">Team Rheggie</div>
+          <div class="score-kills" style="color:var(--rheggie)">358</div>
+          <div class="score-label">Total Kills</div>
+        </div>
+      </div>
+    </div>
+    <div class="match-stats-grid">
+      <div class="stat-block" style="--accent:var(--red)"><div class="stat-block-title">🗡 Top Kills</div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">皇狼I</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">51</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">Vietnam</div><div class="stat-guild">Melancholy · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:90%"></div></div><span class="stat-val">46</span></div>
+        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">AFKy</div><div class="stat-guild">RAшR · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:86%"></div></div><span class="stat-val">44</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">天天天</div><div class="stat-guild">Melancholy · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:84%"></div></div><span class="stat-val">43</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">Delirax</div><div class="stat-guild">Unhinged肉 · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:80%"></div></div><span class="stat-val">41</span></div>
+      </div>
+      <div class="stat-block" style="--accent:var(--orange)"><div class="stat-block-title">💥 Top Damage</div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">皇狼I</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">4.0M</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">Pho</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:98%"></div></div><span class="stat-val">3.9M</span></div>
+        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">Delirax</div><div class="stat-guild">Unhinged肉 · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:89%"></div></div><span class="stat-val">3.6M</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">AFKy</div><div class="stat-guild">RAшR · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:89%"></div></div><span class="stat-val">3.6M</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">fruitlooops</div><div class="stat-guild">ICE · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:86%"></div></div><span class="stat-val">3.4M</span></div>
+      </div>
+      <div class="stat-block" style="--accent:var(--green)"><div class="stat-block-title">💚 Top Healing</div>
+        <div class="stat-row"><span class="stat-pos g">1</span><div class="stat-info"><div class="stat-name">xSouless</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:100%"></div></div><span class="stat-val">3.5M</span></div>
+        <div class="stat-row"><span class="stat-pos s">2</span><div class="stat-info"><div class="stat-name">Jalinss</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:69%"></div></div><span class="stat-val">2.4M</span></div>
+        <div class="stat-row"><span class="stat-pos b">3</span><div class="stat-info"><div class="stat-name">apgonzo</div><div class="stat-guild">PUSH · Arelite</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:65%"></div></div><span class="stat-val">2.3M</span></div>
+        <div class="stat-row"><span class="stat-pos">4</span><div class="stat-info"><div class="stat-name">Greeto</div><div class="stat-guild">JAILEDシ · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:58%"></div></div><span class="stat-val">2.0M</span></div>
+        <div class="stat-row"><span class="stat-pos">5</span><div class="stat-info"><div class="stat-name">narlynar</div><div class="stat-guild">Undercooked · Rheggie</div></div><div class="stat-bar-bg"><div class="stat-bar-fg" style="width:56%"></div></div><span class="stat-val">2.0M</span></div>
+      </div>
+    </div>
+    <div class="roster-title">Full Roster — Team Arelite</div>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>Weapons</th><th>Guild</th><th>Player</th><th>Kills</th><th>Assists</th><th>Damage</th><th>Taken</th><th>Healing</th></tr></thead><tbody id="ar2-arelite"></tbody></table></div>
+    <div class="roster-title">Full Roster — Team Rheggie</div>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>Weapons</th><th>Guild</th><th>Player</th><th>Kills</th><th>Assists</th><th>Damage</th><th>Taken</th><th>Healing</th></tr></thead><tbody id="ar2-rheggie"></tbody></table></div>
   </div>
 
   <footer><p>T&amp;L Tournament Season 1 &nbsp;·&nbsp; <a href="https://www.tnltourney.com">tnltourney.com</a></p></footer>
@@ -1196,187 +1312,186 @@ buildTableByTeam('aw2-wicked', aw2, 'Wicked');
 
 // Full combined roster
 const fullRoster = [ // [name, guild, team, gp, kills, assists, damage, taken, healing]
-  ["IIIIIII","JAILEDシ","Rheggie",4,249,405,18851960,3448308,73647],
+  ["IIIIIII","JAILEDシ","Rheggie",6,317,571,26441932,5238299,101857],
+  ["尸ho","Undercooked","Wicked",6,316,656,25110691,4419671,326890],
+  ["xSouless","JAILEDシ","Rheggie",6,1,298,426859,4207675,24945116],
+  ["Delirax","Unhinged肉","Arelite",6,307,695,23032950,3298933,66143],
+  ["皇狼I","PUSH","Arelite",6,262,438,21688050,5795522,4778],
+  ["AFKy","RAшR","Arelite",6,316,660,21503501,2813752,103213],
+  ["McLovinッ","JAILEDシ","Rheggie",6,221,561,20407182,9073056,12582],
+  ["nightghost1","JAILEDシ","Rheggie",6,204,532,19656053,16226362,134835],
+  ["fruitlooops","ICE","Arelite",5,236,487,19117342,4605588,333206],
   ["edmun","ICE","Bora",4,211,325,18721834,3992516,0],
-  ["尸ho","Undercooked","Wicked",4,225,471,16286884,2828732,252893],
-  ["xSouless","JAILEDシ","Rheggie",4,1,217,277794,2862630,16246961],
+  ["Justin","JAILEDシ","Rheggie",6,211,474,17350035,7150108,890670],
+  ["TechnoDroid","JAILEDシ","Rheggie",6,250,476,17850485,7029093,0],
+  ["Jalinss","JAILEDシ","Rheggie",6,2,264,398078,3460593,16864065],
+  ["apgonzo","PUSH","Arelite",6,2,272,365569,3258278,16888246],
+  ["豆犬","Boba Tea","Bora",6,253,446,16627473,9121350,84170],
   ["Earthquake","Undercooked","Wicked",4,164,312,16144275,3684478,221409],
-  ["Delirax","Unhinged肉","Arelite",4,223,476,15444352,2057767,42753],
+  ["CosmicBrisket","ICE","Arelite",6,251,405,15081175,4355339,123883],
   ["be","ICE","Bora",4,169,414,14901708,8065964,172448],
   ["Nathias","JAILEDシ","Wicked",4,156,313,14790892,6940575,100672],
-  ["AFKy","RAшR","Arelite",4,233,456,14421886,1775589,55149],
+  ["TazzZ悪","MILK°","Wicked",5,185,353,14649208,6040198,10455],
+  ["Greeto","JAILEDシ","Rheggie",6,0,330,358311,3641187,14173843],
+  ["Ossenagon","MILK°","Wicked",6,174,385,14327416,5100488,115571],
+  ["ChunkyBruhdaツ","JAILEDシ","Rheggie",6,205,373,14201762,9249801,129054],
+  ["Zyrwolf","Bubble blowers","Rheggie",6,3,276,435751,5943025,13762285],
   ["Jharol","Ma Vontade","Bora",4,184,329,13792480,2263856,97691],
   ["Biniツ","BackShotz骨","Arelite",4,139,324,13710706,4521510,5652],
-  ["TechnoDroid","JAILEDシ","Rheggie",4,209,373,13421178,5048615,0],
-  ["皇狼I","PUSH","Arelite",4,165,294,13222028,4170972,4224],
-  ["McLovinッ","JAILEDシ","Rheggie",4,149,382,12842360,6505632,12582],
-  ["nightghost1","JAILEDシ","Rheggie",4,141,391,12637331,10050229,84083],
-  ["Justin","JAILEDシ","Rheggie",4,157,354,12110786,4445171,546492],
+  ["Revioli","Undercooked","Wicked",6,169,473,13269329,12581171,368038],
+  ["eeiv","JAILEDシ","Rheggie",6,186,389,13451387,10153218,142463],
+  ["Mgmt","Undercooked","Wicked",6,2,365,441408,4953182,12815336],
+  ["Marruh","Ma Vontade","Arelite",6,0,374,298738,4375469,12924287],
+  ["narlynar","Undercooked","Wicked",6,3,443,739837,5591847,12321725],
+  ["EgirlWaifu","PUSH","Arelite",6,4,452,340620,2116810,12335048],
   ["Katie","Ma Vontade","Arelite",4,115,250,12230095,4705190,84790],
+  ["ShiFood","Undercooked","Wicked",6,1,68,719000,3130457,11569553],
   ["こigこagRule","Undercooked","Bora",4,109,261,11763597,6612225,64862],
+  ["Dioxin","JAILEDシ","Rheggie",6,2,307,298795,3069317,11466508],
   ["·Flaviz","Ma Vontade","Bora",4,109,418,11677188,5082457,77526],
-  ["豆犬","Boba Tea","Bora",4,189,335,11465884,6269182,58937],
-  ["apgonzo","PUSH","Arelite",4,2,193,203626,2243832,11248744],
   ["Margheritaa","Undercooked","Wicked",4,97,326,11082915,7291647,318514],
-  ["Jalinss","JAILEDシ","Rheggie",4,0,195,248385,2581070,11035806],
   ["Rosie·","MILK°","Wicked",4,0,20,318431,3448520,10891931],
+  ["Udon","Undercooked","Wicked",6,2,46,510883,6022481,10625145],
+  ["Paella","Undercooked","Wicked",6,122,413,10956382,11815247,137504],
   ["Artemis°","JAILEDシ","Rheggie",4,99,266,11047713,5964905,10434],
+  ["Hitzッ","Ma Vontade","Arelite",6,101,341,10668510,6920102,109419],
+  ["Vietnam","Melancholy","Arelite",6,216,319,10465930,10236702,197717],
   ["Selumii","Unhinged肉","Arelite",4,1,169,219845,2268286,10436161],
-  ["Revioli","Undercooked","Bora",4,129,384,10280224,7818605,242388],
-  ["fruitlooops","ICE","Bora",3,152,314,10305091,2934608,205149],
-  ["CosmicBrisket","ICE","Arelite",4,180,287,10409384,3067480,59721],
-  ["Greeto","JAILEDシ","Rheggie",4,0,247,236798,2908328,10150456],
-  ["Zyrwolf","Bubble blowers","Rheggie",4,3,211,312391,3834547,9541273],
+  ["mars","JAILEDシ","Rheggie",6,183,276,10087951,9832658,79865],
+  ["Wintrr","Undercooked","Wicked",6,124,342,9782271,14724375,319087],
   ["Migatte死","MILK°","Wicked",4,98,158,9712646,4136762,37217],
+  ["Fab","JAILEDシ","Wicked",6,2,274,173993,3456199,9533806],
   ["of","BackShotz骨","Arelite",4,146,235,9226955,5351229,231954],
-  ["Ossenagon","MILK°","Wicked",4,121,251,9312660,3775954,92982],
-  ["ChunkyBruhdaツ","JAILEDシ","Rheggie",4,154,253,9178834,5956157,129054],
+  ["天天天","Melancholy","Arelite",6,173,246,9149687,5092668,62053],
+  ["RayPeat","PUSH","Arelite",6,173,269,8963949,9023562,198343],
   ["Krul","Ma Vontade","Bora",4,1,186,361800,2062088,8788539],
-  ["Marruh","Ma Vontade","Arelite",4,0,253,194953,3387234,8950285],
-  ["Mgmt","Undercooked","Bora",4,0,260,284402,3556687,8553393],
+  ["Keppy","Undercooked","Wicked",6,0,119,1019592,6014029,7925248],
   ["Jehoo","Ma Vontade","Bora",4,120,225,8498954,6908070,264036],
-  ["EgirlWaifu","PUSH","Arelite",4,3,311,243999,1297252,8503650],
   ["Eddston","JAILEDシ","Wicked",4,1,315,188115,1030136,8551387],
-  ["eeiv","JAILEDシ","Wicked",4,123,270,8450396,7414205,115462],
+  ["议员","PUSH","Arelite",6,193,228,8566889,5049317,133003],
   ["inoki","MILK°","Wicked",3,104,139,8511016,3590631,19774],
-  ["narlynar","Undercooked","Wicked",4,2,314,471881,3379494,8050003],
+  ["Van","Disregarded","Arelite",6,0,433,100782,1717898,8414383],
   ["Mudin","Ma Vontade","Bora",3,88,259,8395187,1729826,91671],
+  ["Raitou","Bubble blowers","Rheggie",6,182,211,8396255,4677525,0],
   ["ShawarmaShuffle","PUSH","Bora",4,138,279,8220552,4037716,27051],
+  ["YoonJ","Boba Tea","Bora",2,87,215,8210788,3185930,15699],
   ["bbbommobbb","MILK°","Wicked",4,2,203,179900,1643878,8010400],
   ["Amu","MILK°","Wicked",4,94,208,8128673,3102925,39860],
+  ["Mostley","PUSH","Arelite",6,2,261,354748,5480728,7716994],
   ["stepsis芝","JAILEDシ","Rheggie",4,1,306,218444,1320456,7815920],
   ["Riemann","Undercooked","Bora",4,1,284,218771,2112632,7758282],
-  ["Hitzッ","Ma Vontade","Arelite",4,84,251,7718686,4687177,69698],
+  ["FairAngel尹","JAILEDシ","Rheggie",6,133,232,7584112,7958085,191789],
   ["stepbro岁","JAILEDシ","Rheggie",4,129,208,7358691,5633511,293445],
-  ["Udon","Undercooked","Bora",4,2,34,307146,4215379,7222220],
-  ["ShiFood","Undercooked","Wicked",4,0,50,473839,2242881,7030928],
+  ["Xytosぺ","Unhinged肉","Arelite",6,136,208,7520515,4657758,0],
   ["Ellie·","BackShotz骨","Arelite",4,1,91,458523,2151813,7016732],
-  ["mars","JAILEDシ","Rheggie",4,133,191,7315627,6319313,79865],
-  ["Dioxin","JAILEDシ","Rheggie",4,2,243,210448,1953301,7166837],
-  ["Paella","Undercooked","Wicked",4,96,292,7287506,7750207,89051],
-  ["Vietnam","Melancholy","Arelite",4,132,223,7014736,7362093,129730],
+  ["Spydur芝","JAILEDシ","Rheggie",6,1,245,56458,4022567,7294103],
   ["Sharkjitsu","ICE","Bora",4,1,180,295290,2750117,6772544],
-  ["Wintrr","Undercooked","Bora",4,91,239,6800958,9178193,250259],
   ["BadBeatBrad","MILK°","Wicked",4,5,182,715863,2025466,6314757],
+  ["xTheBurntPeanut","JAILEDシ","Rheggie",4,90,242,6950931,5905491,74375],
   ["SmallButWhole","Disregarded","Arelite",4,138,188,7017892,4725148,3839],
-  ["TazzZ悪","MILK°","Wicked",3,104,198,6803173,3228527,10455],
+  ["요마마","Boba Tea","Bora",6,0,382,6118,2308795,6855535],
+  ["Strygwyr°","MILK°","Wicked",2,76,154,6745973,1259661,96630],
   ["AyoJohn","Unhinged肉","Rheggie",2,73,126,6663622,2965111,0],
-  ["Fab","JAILEDシ","Wicked",4,1,193,107041,2364299,6551359],
+  ["Dravメ","Unhinged肉","Arelite",6,128,276,6594232,3564593,2793],
   ["Cookies","Undercooked","Bora",4,129,191,6585652,2492871,7560],
-  ["Van","Disregarded","Rheggie",4,0,302,64361,1157384,6094107],
+  ["Elrokiii","Unhinged肉","Rheggie",3,1,153,324717,1773751,5859891],
   ["·ParaLLax·","Ma Vontade","Bora",4,4,165,448207,4419584,5695642],
   ["msgrayness","ICE","Bora",3,2,171,176807,1137687,5933130],
   ["Raye","Undercooked","Wicked",4,1,176,337738,2111241,5740227],
   ["SprayMachine","ICE","Bora",4,97,207,5974467,3130580,0],
   ["Panda","MILK°","Wicked",4,113,158,5846360,4100689,93568],
-  ["Keppy","Undercooked","Wicked",4,0,77,613483,3197553,5306487],
   ["Coot","JAILEDシ","Rheggie",3,55,224,5740274,4210221,131470],
-  ["RayPeat","PUSH","Bora",4,98,189,5709035,6794503,150726],
+  ["RayPeat","PUSH","Arelite",6,173,269,8963949,9023562,198343],
   ["FaytCrus","Unhinged肉","Rheggie",4,73,226,5635882,2963353,77923],
-  ["Raitou","Bubble blowers","Rheggie",4,128,168,5675597,3025677,0],
-  ["FairAngel尹","JAILEDシ","Rheggie",4,92,187,5467089,5389702,135441],
   ["amaterasu","NIGHT","Wicked",4,88,198,5181050,5982688,164450],
   ["Elliツ","ICE","Bora",4,1,247,161841,1588733,5157018],
-  ["天天天","Melancholy","Arelite",4,98,159,5208091,3229430,39535],
-  ["Xytosぺ","Unhinged肉","Arelite",4,96,146,5243691,3378256,0],
+  ["Krippler","Nike","Wicked",3,0,232,140314,1363128,4994707],
+  ["Franks","PUSH","Arelite",5,3,263,358026,8398511,4641470],
   ["Saint","Goths","Bora",4,0,199,51565,1440349,4922364],
   ["メsaint","SOUP","Rheggie",2,58,108,4916870,1027516,50565],
+  ["hammyjammy","PUSH","Arelite",6,1,288,125019,3527058,4836224],
   ["SrDrake","PUSH","Bora",4,2,190,277790,2867146,4500319],
   ["sunny㕯","JAILEDシ","Rheggie",4,104,140,4528070,5774273,188676],
   ["Feelix","PUSH","Arelite",4,41,158,4557095,5601312,151810],
-  ["요마마","Boba Tea","Bora",4,0,259,3842,1712531,4652922],
   ["Natejas","Ma Vontade","Arelite",4,1,136,425533,3472221,4149109],
-  ["Dravメ","Unhinged肉","Arelite",4,88,187,4433222,2392745,2793],
-  ["议员","PUSH","Arelite",4,97,134,4302273,3639252,101712],
+  ["Akaru华","Disregarded","Arelite",6,6,244,724055,4305892,3796219],
+  ["Sakki","Melancholy","Arelite",4,84,165,4391498,4224546,60483],
   ["Dusk风暴","PUSH","Arelite",4,0,187,71506,2106981,4323592],
   ["bloomy","JAILEDシ","Wicked",4,0,299,17346,1384840,4369356],
   ["Noodle","JAILEDシ","Rheggie",4,0,193,66932,1811155,4315663],
-  ["Spydur芝","JAILEDシ","Rheggie",4,0,169,28193,2761127,4320022],
   ["Fae","Undercooked","Wicked",4,0,171,81226,2201588,4232835],
-  ["Franks","PUSH","Arelite",4,3,214,288235,6778508,3780085],
-  ["Mostley","PUSH","Arelite",3,1,133,184516,2641976,3828805],
-  ["hammyjammy","PUSH","Arelite",4,0,190,96883,2365091,3749778],
+  ["Alexa","Unhinged肉","Arelite",4,1,222,224475,1644649,3945197],
+  ["공상","ICE","Arelite",6,1,378,250851,2029074,3875107],
+  ["MDM","ICE","Arelite",4,1,255,138750,1815629,3925919],
+  ["ReinaKertia","PUSH","Arelite",6,0,330,54026,1485947,3717489],
+  ["ChouxCreme","Unhinged肉","Arelite",6,2,438,146221,4560558,3608215],
   ["Tangueray","MILK°","Wicked",4,0,180,12796,2693499,3627552],
-  ["Silch","Melancholy","Bora",2,2,33,246536,1953649,3292963],
-  ["Krippler","Nike","Wicked",2,0,162,87630,693109,3417795],
   ["Mednev","Ma Vontade","Bora",4,1,229,443340,1654403,3042662],
   ["amidalarose","MILK°","Wicked",4,1,11,60282,2318097,3408984],
   ["Dugthias","JAILEDシ","Wicked",4,1,230,61494,2214034,3338782],
-  ["Terrormisu狐","Undercooked","Bora",3,0,126,30590,1090841,3212542],
+  ["Trazodoneツ","JAILEDシ","Rheggie",5,0,266,83790,1916385,3105278],
+  ["Kxle","Melancholy","Arelite",6,67,112,3092314,4448323,92435],
   ["Fade","ICE","Bora",2,40,87,3115645,3436549,37820],
-  ["Akaru华","Disregarded","Arelite",4,5,163,474466,2973158,2564764],
-  ["공상","ICE","Arelite",4,1,267,249859,1375461,2649475],
+  ["6","PUSH","Arelite",4,1,194,104524,1321232,2820171],
   ["ilybear","MILK°","Wicked",4,0,179,37030,1007636,2825121],
+  ["萊扎","Undercooked","Rheggie",4,0,285,30526,1007645,2811218],
   ["Mo","MILK°","Wicked",3,0,171,31581,866632,2804042],
-  ["Trazodoneツ","JAILEDシ","Rheggie",4,0,229,56595,1749483,2711729],
+  ["aquillo寶","Undercooked","Wicked",6,1,271,109585,3232229,2498356],
   ["Cream","Undercooked","Bora",4,0,283,58846,1321026,2526789],
-  ["Krowck神","Ma Vontade","Bora",4,2,213,161875,2389590,1913825],
-  ["ReinaKertia","PUSH","Arelite",4,0,240,37528,1009306,2430373],
-  ["Sakki","Melancholy","Bora",2,42,98,2383818,2058117,16814],
-  ["Justin","Ma Vontade","Bora",2,0,88,66717,1363568,2333864],
+  ["Plumb3rcrack","Unhinged肉","Arelite",4,0,177,39447,1592658,2398146],
   ["xKanekiiTV","Undercooked","Wicked",4,19,201,2129257,2859885,235519],
   ["Pewf","JAILEDシ","Wicked",4,4,92,2231101,2872979,115583],
-  ["ChouxCreme","Unhinged肉","Arelite",4,2,306,100277,3264343,2246274],
-  ["Kxle","Melancholy","Bora",4,52,90,2270636,3286850,61249],
   ["Atheling","MILK°","Wicked",4,0,128,42085,1274298,2224279],
   ["Qigzhou","JAILEDシ","Rheggie",4,0,262,62618,1748362,2203312],
-  ["Mnoe","Bubble blowers","Rheggie",2,0,70,88315,788448,2092348],
-  ["MDM","ICE","Arelite",2,1,182,84176,826228,2055417],
+  ["Krowck神","Ma Vontade","Bora",4,2,213,161875,2389590,1913825],
+  ["Koiv","JAILEDシ","Wicked",6,5,220,785705,3191077,1289571],
   ["EddyGSlayer","Undercooked","Wicked",4,0,56,2679,2101412,2017539],
-  ["Eshaberry","PUSH","Arelite",2,34,82,1957765,2028881,26443],
+  ["MrCantoni","Disregarded","Arelite",6,11,118,1406903,3745229,580849],
+  ["cyclingpig","Undercooked","Bora",6,1,265,53164,2394442,1909000],
+  ["NotTheHealer火","ICE","Arelite",3,1,172,88523,1513596,1797496],
   ["TOPDAWG照","Ma Vontade","Bora",4,0,194,83484,1273042,1788297],
-  ["Alexa","Unhinged肉","Arelite",2,1,111,113794,660281,1722255],
-  ["aquillo寶","Undercooked","Wicked",4,1,185,82895,2305655,1715014],
-  ["Dsdayn","MILK°","Wicked",4,0,68,472700,3395643,1313536],
   ["Micheruメ","PUSH","Bora",4,14,121,1616317,4349167,158797],
   ["Duthias","JAILEDシ","Wicked",4,7,73,1534664,3367096,239790],
   ["kiersii","BackShotz骨","Arelite",4,0,124,33548,1380149,1730373],
+  ["Yuzurain","JAILEDシ","Rheggie",6,2,106,355539,5430398,1380950],
   ["shq","ICE","Bora",4,1,252,72283,1006436,1573504],
-  ["Yuzurain","JAILEDシ","Rheggie",4,2,83,258680,3894541,1145333],
-  ["Koiv","JAILEDシ","Wicked",4,4,145,570732,1946404,733309],
-  ["cyclingpig","Undercooked","Bora",4,1,204,41341,1605128,1244409],
+  ["McDo","Melancholy","Arelite",6,2,274,1046580,3212686,348996],
+  ["Dagnerus","MILK°","Wicked",6,8,196,1097552,5454241,338830],
+  ["Forrest","JAILEDシ","Rheggie",6,5,160,937875,5495601,479279],
   ["g0tcha","ICE","Arelite",4,1,38,984207,4298854,286517],
-  ["Forrest","JAILEDシ","Rheggie",4,5,119,788831,4156664,461616],
   ["FelpyK","Ma Vontade","Bora",4,5,71,392881,2616524,854721],
+  ["RheGGie","Undercooked","Wicked",6,0,83,291278,6292970,932418],
   ["Kyr1n","BackShotz骨","Arelite",4,2,90,1079091,3421918,121347],
   ["meow","ICE","Bora",2,0,120,10837,897987,1095887],
-  ["Dagnerus","MILK°","Wicked",4,4,140,689317,3784972,239406],
-  ["RheGGie","Undercooked","Bora",4,0,62,181127,4322937,710011],
-  ["McDo","Melancholy","Arelite",4,1,205,680924,1894544,200428],
-  ["Lexaproツ","JAILEDシ","Rheggie",4,1,46,252631,4623314,609307],
-  ["Clearedメ","JAILEDシ","Rheggie",4,3,93,500162,4750251,343302],
-  ["HubertCumbrdale","Disregarded","Arelite",4,1,73,791027,2119204,37362],
+  ["RedCamper","PUSH","Arelite",6,3,151,840905,9612709,85258],
   ["Wolferwolf","Undercooked","Wicked",4,2,50,703908,2583853,48805],
-  ["RedCamper","PUSH","Bora",4,3,122,654474,6767365,77317],
   ["GayFurryTank","ICE","Bora",4,0,41,161562,4107464,565879],
   ["Loudpack","Disregarded","Rheggie",3,2,65,556305,2354138,169207],
-  ["MrCantoni","Disregarded","Arelite",4,0,62,185343,2260368,540033],
+  ["Picklesnaus","Undercooked","Wicked",5,2,88,521097,3043103,189824],
+  ["Riikuu","Undercooked","Wicked",6,0,80,306860,3623236,382196],
+  ["Melee","Undercooked","Wicked",6,5,77,579194,6510555,66826],
   ["Slayismo","MILK°","Wicked",4,0,67,460261,2923347,180983],
   ["Noah","JAILEDシ","Rheggie",4,0,121,348137,3315587,269486],
   ["dark光","JAILEDシ","Wicked",4,2,26,420124,3541811,164792],
-  ["Prozacツ","PUSH","Bora",3,1,68,406029,2503502,124444],
+  ["Prozacツ","PUSH","Arelite",5,1,91,720545,4251300,160632],
   ["xDebo","Disregarded","Rheggie",4,2,64,244509,3668129,213322],
   ["toputasso","Ma Vontade","Bora",3,2,37,379712,2009625,65935],
-  ["Riikuu","Undercooked","Wicked",4,0,66,199485,2298737,245657],
   ["encore","JAILEDシ","Rheggie",4,2,111,321145,4051404,104900],
-  ["Melee","Undercooked","Wicked",4,3,54,368251,4093097,38986],
-  ["Picklesnaus","Undercooked","Bora",3,1,63,281681,2095369,107427],
-  ["Sayaka","Undercooked","Wicked",4,0,44,141030,1282054,238587],
-  ["Bladurken","PUSH","Arelite",4,0,80,263977,3739805,106673],
-  ["WarReDeeMeR","MILK°","Wicked",2,0,27,234008,1607674,119285],
-  ["Turnip","Undercooked","Bora",4,2,109,142025,2703008,196449],
-  ["Realix","Unhinged肉","Arelite",4,0,34,222635,2258107,113272],
-  ["NWGhost","Unhinged肉","Rheggie",4,2,38,124837,3361547,55561],
-  ["stepson矛","JAILEDシ","Rheggie",4,0,83,181374,1615023,119672],
-  ["Pukei","Unhinged肉","Arelite",4,3,92,259356,1100306,35510],
-  ["Levityy","JAILEDシ","Wicked",4,0,55,187014,3008973,95965],
-  ["Moon乂","PUSH","Bora",4,1,112,169965,1656593,109058],
+  ["ADub187","JAILEDシ","Rheggie",6,1,58,192826,3897404,228934],
+  ["Moon乂","PUSH","Arelite",6,2,186,259752,2384221,159119],
+  ["Turnip","Undercooked","Wicked",6,2,149,233463,3428818,265709],
+  ["Pukei","Unhinged肉","Arelite",6,6,116,393578,2078387,74100],
+  ["Ruthlesssssss","Undercooked","Wicked",6,0,65,305562,5052085,74144],
+  ["NWGhost","Unhinged肉","Arelite",6,2,61,233609,4905108,91617],
+  ["찬물","Undercooked","Wicked",6,2,72,223455,3654011,96805],
+  ["MEW餓","Unhinged肉","Arelite",6,3,107,301840,1883904,4918],
+  ["Levityy","JAILEDシ","Rheggie",6,0,79,261313,4229083,113056],
+  ["Bladurken","PUSH","Arelite",6,0,121,388850,5379867,134782],
   ["YaBoom雅博姆","PUSH","Bora",4,0,34,145373,3602230,110107],
-  ["ADub187","JAILEDシ","Rheggie",4,0,43,108849,2835845,145053],
-  ["Ruthlesssssss","Undercooked","Bora",4,0,42,178758,3309689,47580],
-  ["MEW餓","Unhinged肉","Arelite",4,2,75,220183,1195141,4108],
-  ["찬물","Undercooked","Wicked",4,2,52,144533,2391924,69080],
-  ["blood_神之血","MILK°","Wicked",4,0,9,162055,6215818,148886],
+  ["stepson矛","JAILEDシ","Rheggie",4,0,83,181374,1615023,119672],
+  ["HubertCumbrdale","Disregarded","Arelite",4,1,73,791027,2119204,37362],
+  ["Sayaka","Undercooked","Wicked",6,0,53,282112,2813642,527017],
+  ["血神之血","MILK°","Wicked",4,0,9,162055,6215818,148886],
 ];
 
 const teamColors = {Arelite:'var(--arelite)',Bora:'var(--bora)',Rheggie:'var(--rheggie)',Wicked:'var(--wicked)'};
@@ -1431,6 +1546,210 @@ function initStars(){stars=[];for(let i=0;i<180;i++){stars.push({x:Math.random()
 function drawStars(){ctx.clearRect(0,0,canvas.width,canvas.height);for(const s of stars){ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle=s.hue?`hsla(${s.hue},70%,75%,${s.o})`:`rgba(255,255,255,${s.o})`;ctx.fill();s.o+=s.s*.008*s.d;if(s.o>0.65||s.o<0.1)s.d*=-1;}requestAnimationFrame(drawStars);}
 window.addEventListener('resize',()=>{resize();initStars();});
 resize();initStars();drawStars();
+
+// ── AR G1 ──
+const ar1=[
+  {rank:1,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"ICE",player_name:"fruitlooops",team:"Arelite",kills:63,assists:100,damage_dealt:5387897,damage_taken:806751,healing:64732},
+  {rank:2,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"PUSH",player_name:"议员",team:"Arelite",kills:56,assists:51,damage_dealt:2202092,damage_taken:622058,healing:2217},
+  {rank:3,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"Pho",team:"Rheggie",kills:50,assists:120,damage_dealt:4901203,damage_taken:814414,healing:34445},
+  {rank:4,weapon_1:"Dagger",weapon_2:"Staff",guild_name:"MILK°",player_name:"TazzZ悪",team:"Arelite",kills:49,assists:82,damage_dealt:4884700,damage_taken:1647273,healing:0},
+  {rank:5,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"PUSH",player_name:"皇狼I",team:"Arelite",kills:46,assists:91,damage_dealt:4463533,damage_taken:975119,healing:554},
+  {rank:6,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"Unhinged肉",player_name:"Delirax",team:"Arelite",kills:43,assists:102,damage_dealt:4008688,damage_taken:851403,healing:16466},
+  {rank:7,weapon_1:"Dagger",weapon_2:"Staff",guild_name:"JAILEDシ",player_name:"nightghost1",team:"Rheggie",kills:40,assists:87,damage_dealt:4323822,damage_taken:3544703,healing:31953},
+  {rank:8,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"PUSH",player_name:"RayPeat",team:"Rheggie",kills:40,assists:53,damage_dealt:1807499,damage_taken:841689,healing:0},
+  {rank:9,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"RAшR",player_name:"AFKy",team:"Arelite",kills:39,assists:102,damage_dealt:3517321,damage_taken:610750,healing:22452},
+  {rank:10,weapon_1:"Dagger",weapon_2:"Staff",guild_name:"JAILEDシ",player_name:"IIIIII",team:"Rheggie",kills:38,assists:104,damage_dealt:4481514,damage_taken:913162,healing:16526},
+  {rank:11,weapon_1:"Crossbow",weapon_2:"Dagger",guild_name:"Melancholy",player_name:"Vietnam",team:"Arelite",kills:38,assists:48,damage_dealt:1781073,damage_taken:1425645,healing:46641},
+  {rank:12,weapon_1:"Spear",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"eeiv",team:"Arelite",kills:37,assists:64,damage_dealt:3024576,damage_taken:1667555,healing:13897},
+  {rank:13,weapon_1:"Spear",weapon_2:"Wand",guild_name:"Boba Tea",player_name:"豆犬",team:"sub",kills:35,assists:69,damage_dealt:3046358,damage_taken:1595365,healing:13741},
+  {rank:14,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"ICE",player_name:"CosmicBrisket",team:"Arelite",kills:34,assists:62,damage_dealt:2411554,damage_taken:630803,healing:41675},
+  {rank:15,weapon_1:"Spear",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"ChunkyBruhdaツ",team:"Rheggie",kills:33,assists:89,damage_dealt:3252840,damage_taken:2211898,healing:0},
+  {rank:16,weapon_1:"Spear",weapon_2:"SnS",guild_name:"JAILEDシ",player_name:"Justin",team:"Rheggie",kills:32,assists:76,damage_dealt:3152403,damage_taken:1334281,healing:129764},
+  {rank:17,weapon_1:"Crossbow",weapon_2:"Dagger",guild_name:"Melancholy",player_name:"天天天",team:"Arelite",kills:32,assists:47,damage_dealt:1835114,damage_taken:1087700,healing:17861},
+  {rank:18,weapon_1:"Spear",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"McLovinツ",team:"Arelite",kills:31,assists:109,damage_dealt:4301517,damage_taken:1600633,healing:0},
+  {rank:19,weapon_1:"Spear",weapon_2:"Orb",guild_name:"MILK°",player_name:"Ossenagon",team:"Arelite",kills:30,assists:75,damage_dealt:3077462,damage_taken:674339,healing:9770},
+  {rank:20,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"mars",team:"Rheggie",kills:29,assists:47,damage_dealt:1557995,damage_taken:1920338,healing:0},
+  {rank:21,weapon_1:"Dagger",weapon_2:"Crossbow",guild_name:"Bubble blowers",player_name:"Raitou",team:"Rheggie",kills:27,assists:27,damage_dealt:1607562,damage_taken:812451,healing:0},
+  {rank:22,weapon_1:"Staff",weapon_2:"Wand",guild_name:"Undercooked",player_name:"Revioli",team:"Rheggie",kills:26,assists:70,damage_dealt:1914286,damage_taken:2753686,healing:46732},
+  {rank:23,weapon_1:"Dagger",weapon_2:"Crossbow",guild_name:"Melancholy",player_name:"Sakki",team:"Arelite",kills:24,assists:32,damage_dealt:1125192,damage_taken:1122967,healing:21585},
+  {rank:24,weapon_1:"Dagger",weapon_2:"Crossbow",guild_name:"Unhinged肉",player_name:"Xytosぺ",team:"Arelite",kills:22,assists:31,damage_dealt:1206082,damage_taken:727644,healing:0},
+  {rank:25,weapon_1:"Dagger",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"FairAngel尹",team:"Rheggie",kills:21,assists:28,damage_dealt:1148155,damage_taken:1454435,healing:26936},
+  {rank:26,weapon_1:"Staff",weapon_2:"Wand",guild_name:"Undercooked",player_name:"Paella",team:"Arelite",kills:19,assists:75,damage_dealt:2427185,damage_taken:2213411,healing:17857},
+  {rank:27,weapon_1:"Staff",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"xTheBurntPeanut",team:"Rheggie",kills:16,assists:61,damage_dealt:1987489,damage_taken:1628584,healing:15306},
+  {rank:28,weapon_1:"Dagger",weapon_2:"Crossbow",guild_name:"Unhinged肉",player_name:"Dravメ",team:"Arelite",kills:14,assists:45,damage_dealt:926550,damage_taken:716463,healing:0},
+  {rank:29,weapon_1:"Staff",weapon_2:"Wand",guild_name:"Undercooked",player_name:"Wintrr",team:"Rheggie",kills:12,assists:60,damage_dealt:1547400,damage_taken:3353162,healing:43481},
+  {rank:30,weapon_1:"Staff",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"TechnoDroid",team:"Rheggie",kills:12,assists:34,damage_dealt:1486296,damage_taken:769802,healing:0},
+  {rank:31,weapon_1:"Longbow",weapon_2:"Crossbow",guild_name:"Melancholy",player_name:"Kxle",team:"Arelite",kills:12,assists:18,damage_dealt:673703,damage_taken:930459,healing:28895},
+  {rank:32,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"Ma Vontade",player_name:"Hitzッ",team:"Arelite",kills:10,assists:50,damage_dealt:1539344,damage_taken:1348715,healing:24590},
+  {rank:33,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"Disregarded",player_name:"MrCantoni",team:"Arelite",kills:8,assists:25,damage_dealt:673017,damage_taken:784462,healing:17737},
+  {rank:34,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"MILK°",player_name:"Dagnerus",team:"Arelite",kills:3,assists:28,damage_dealt:240942,damage_taken:937977,healing:57650},
+  {rank:35,weapon_1:"Staff",weapon_2:"Wand",guild_name:"JAILEDシ",player_name:"Jalinss",team:"Rheggie",kills:2,assists:41,damage_dealt:89932,damage_taken:435181,healing:3425739},
+  {rank:36,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"Jendryx吉",team:"Rheggie",kills:2,assists:17,damage_dealt:286064,damage_taken:1246448,healing:32653},
+  {rank:37,weapon_1:"Staff",weapon_2:"Wand",guild_name:"Undercooked",player_name:"Mgmt",team:"Rheggie",kills:1,assists:61,damage_dealt:101350,damage_taken:886966,healing:2413985},
+  {rank:38,weapon_1:"Staff",weapon_2:"Wand",guild_name:"JAILEDシ",player_name:"Spydur芝",team:"Rheggie",kills:1,assists:46,damage_dealt:20748,damage_taken:657782,healing:1925254},
+  {rank:39,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"PUSH",player_name:"Mostley",team:"Arelite",kills:1,assists:42,damage_dealt:64307,damage_taken:1110941,healing:1383593},
+  {rank:40,weapon_1:"Staff",weapon_2:"Wand",guild_name:"PUSH",player_name:"6",team:"Arelite",kills:1,assists:41,damage_dealt:36209,damage_taken:425499,healing:816088},
+  {rank:41,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"JAILEDシ",player_name:"Koiv",team:"Arelite",kills:1,assists:24,damage_dealt:112041,damage_taken:741015,healing:317786},
+  {rank:42,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"Unhinged肉",player_name:"MEW",team:"Arelite",kills:1,assists:11,damage_dealt:40274,damage_taken:381907,healing:362},
+  {rank:43,weapon_1:"SnS",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"ADub187",team:"Rheggie",kills:1,assists:10,damage_dealt:45907,damage_taken:498881,healing:41232},
+  {rank:44,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"ShiFood",team:"Arelite",kills:1,assists:9,damage_dealt:155688,damage_taken:560212,healing:2970304},
+  {rank:45,weapon_1:"Dagger",weapon_2:"Dagger",guild_name:"Unhinged肉",player_name:"Pukei",team:"Arelite",kills:1,assists:9,damage_dealt:68351,damage_taken:525141,healing:20343},
+  {rank:46,weapon_1:"Dagger",weapon_2:"Dagger",guild_name:"Undercooked",player_name:"Picklesnaus",team:"Rheggie",kills:1,assists:8,damage_dealt:117135,damage_taken:455406,healing:36117},
+  {rank:47,weapon_1:"Dagger",weapon_2:"Spear",guild_name:"Undercooked",player_name:"Melee",team:"Arelite",kills:1,assists:8,damage_dealt:116798,damage_taken:1394613,healing:15061},
+  {rank:48,weapon_1:"Orb",weapon_2:"Orb",guild_name:"Undercooked",player_name:"萊扎",team:"sub",kills:0,assists:107,damage_dealt:9362,damage_taken:162834,healing:875010},
+  {rank:49,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"PUSH",player_name:"EgirlWaifu",team:"Arelite",kills:0,assists:77,damage_dealt:61908,damage_taken:436930,healing:1951565},
+  {rank:51,weapon_1:"Staff",weapon_2:"SnS",guild_name:"ICE",player_name:"NotTheHealer火",team:"Rheggie",kills:0,assists:76,damage_dealt:31400,damage_taken:445243,healing:503816},
+  {rank:52,weapon_1:"Staff",weapon_2:"SnS",guild_name:"Disregarded",player_name:"Van",team:"Rheggie",kills:0,assists:75,damage_dealt:23830,damage_taken:223369,healing:1301819},
+  {rank:53,weapon_1:"Staff",weapon_2:"SnS",guild_name:"Boba Tea",player_name:"요마마",team:"sub",kills:0,assists:73,damage_dealt:1537,damage_taken:320349,healing:1280375},
+  {rank:54,weapon_1:"Longbow",weapon_2:"Staff",guild_name:"Ma Vontade",player_name:"Marruh",team:"Arelite",kills:0,assists:71,damage_dealt:64262,damage_taken:640435,healing:2451408},
+  {rank:55,weapon_1:"Longbow",weapon_2:"Staff",guild_name:"Unhinged肉",player_name:"ChouxCreme",team:"Arelite",kills:0,assists:62,damage_dealt:20439,damage_taken:909340,healing:788759},
+  {rank:56,weapon_1:"Longbow",weapon_2:"Staff",guild_name:"Undercooked",player_name:"narlynar",team:"Arelite",kills:0,assists:57,damage_dealt:146160,damage_taken:1216970,healing:2315243},
+  {rank:57,weapon_1:"Staff",weapon_2:"SnS",guild_name:"JAILEDシ",player_name:"思道",team:"Rheggie",kills:0,assists:55,damage_dealt:13109,damage_taken:299619,healing:692052},
+  {rank:58,weapon_1:"Staff",weapon_2:"SnS",guild_name:"PUSH",player_name:"hammyjammy",team:"Arelite",kills:0,assists:54,damage_dealt:14863,damage_taken:765393,healing:713945},
+  {rank:59,weapon_1:"Staff",weapon_2:"SnS",guild_name:"PUSH",player_name:"ReinaKertia",team:"Arelite",kills:0,assists:53,damage_dealt:5347,damage_taken:327707,healing:693034},
+  {rank:60,weapon_1:"Staff",weapon_2:"SnS",guild_name:"ICE",player_name:"공상",team:"Arelite",kills:0,assists:53,damage_dealt:431,damage_taken:309088,healing:560716},
+  {rank:61,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"Unhinged肉",player_name:"Alexa",team:"Arelite",kills:0,assists:51,damage_dealt:75603,damage_taken:655155,healing:1209937},
+  {rank:62,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"PUSH",player_name:"apgonzo",team:"Arelite",kills:0,assists:50,damage_dealt:104725,damage_taken:542318,healing:3380903},
+  {rank:63,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"JAILEDシ",player_name:"Greeto",team:"Rheggie",kills:0,assists:49,damage_dealt:68628,damage_taken:272682,healing:1984402},
+  {rank:64,weapon_1:"Longbow",weapon_2:"SnS",guild_name:"Undercooked",player_name:"aquillo寶",team:"Arelite",kills:0,assists:49,damage_dealt:19499,damage_taken:492332,healing:487613},
+  {rank:65,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"Disregarded",player_name:"Akaru华",team:"Arelite",kills:0,assists:48,damage_dealt:149446,damage_taken:634002,healing:663058},
+  {rank:66,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"JAILEDシ",player_name:"이쁘니",team:"Rheggie",kills:0,assists:48,damage_dealt:13359,damage_taken:422087,healing:571278},
+  {rank:67,weapon_1:"Longbow",weapon_2:"SnS",guild_name:"ICE",player_name:"MDM",team:"Arelite",kills:0,assists:47,damage_dealt:31136,damage_taken:693555,healing:958774},
+  {rank:68,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"JAILEDシ",player_name:"xSouless",team:"Rheggie",kills:0,assists:46,damage_dealt:106981,damage_taken:722947,healing:5202619},
+  {rank:69,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"JAILEDシ",player_name:"Fab",team:"Arelite",kills:0,assists:43,damage_dealt:36068,damage_taken:514978,healing:1733015},
+  {rank:71,weapon_1:"Staff",weapon_2:"SnS",guild_name:"Unhinged肉",player_name:"Plumb3rcrack",team:"Rheggie",kills:0,assists:40,damage_dealt:8772,damage_taken:377446,healing:816667},
+  {rank:72,weapon_1:"Wand",weapon_2:"Longbow",guild_name:"Melancholy",player_name:"McDo",team:"Arelite",kills:0,assists:38,damage_dealt:220007,damage_taken:742883,healing:87069},
+  {rank:73,weapon_1:"Wand",weapon_2:"Longbow",guild_name:"Bubble blowers",player_name:"Zyrwolf",team:"Rheggie",kills:0,assists:37,damage_dealt:72182,damage_taken:1024073,healing:2400439},
+  {rank:74,weapon_1:"Staff",weapon_2:"SnS",guild_name:"BackShotz骨",player_name:"miffy 3",team:"Arelite",kills:0,assists:35,damage_dealt:13979,damage_taken:211151,healing:649191},
+  {rank:75,weapon_1:"Staff",weapon_2:"Crossbow",guild_name:"JAILEDシ",player_name:"Dioxin",team:"Rheggie",kills:0,assists:34,damage_dealt:59181,damage_taken:490990,healing:2750186},
+  {rank:76,weapon_1:"Staff",weapon_2:"SnS",guild_name:"Undercooked",player_name:"cyclingpig",team:"Rheggie",kills:0,assists:32,damage_dealt:9031,damage_taken:546796,healing:371374},
+  {rank:77,weapon_1:"Staff",weapon_2:"SnS",guild_name:"PUSH",player_name:"Moon乂",team:"Rheggie",kills:0,assists:29,damage_dealt:43432,damage_taken:442432,healing:22980},
+  {rank:78,weapon_1:"Staff",weapon_2:"SnS",guild_name:"Undercooked",player_name:"Turnip",team:"Rheggie",kills:0,assists:22,damage_dealt:58097,damage_taken:437467,healing:38049},
+  {rank:79,weapon_1:"Staff",weapon_2:"SnS",guild_name:"xRTPx",player_name:"awsmhhh",team:"Arelite",kills:0,assists:21,damage_dealt:34977,damage_taken:324771,healing:42164},
+  {rank:80,weapon_1:"Staff",weapon_2:"SnS",guild_name:"Undercooked",player_name:"Keppy",team:"Arelite",kills:0,assists:18,damage_dealt:213774,damage_taken:1888224,healing:1696860},
+  {rank:81,weapon_1:"Spear",weapon_2:"Staff",guild_name:"PUSH",player_name:"Bladurken",team:"Arelite",kills:0,assists:18,damage_dealt:64196,damage_taken:1133116,healing:20722},
+  {rank:82,weapon_1:"Longbow",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"Yuzurain",team:"Rheggie",kills:0,assists:18,damage_dealt:56179,damage_taken:826551,healing:123070},
+  {rank:83,weapon_1:"Spear",weapon_2:"Staff",guild_name:"JAILEDシ",player_name:"Forrest",team:"Rheggie",kills:0,assists:17,damage_dealt:87398,damage_taken:1053814,healing:9044},
+  {rank:84,weapon_1:"Spear",weapon_2:"Staff",guild_name:"Unhinged肉",player_name:"NWGhost",team:"Arelite",kills:0,assists:17,damage_dealt:75119,damage_taken:940674,healing:8716},
+  {rank:85,weapon_1:"Spear",weapon_2:"Staff",guild_name:"PUSH",player_name:"RedCamper",team:"Rheggie",kills:0,assists:16,damage_dealt:77012,damage_taken:1401342,healing:4393},
+  {rank:86,weapon_1:"Longbow",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"Clearedメ",team:"Rheggie",kills:0,assists:14,damage_dealt:144391,damage_taken:1431502,healing:93621},
+  {rank:87,weapon_1:"SnS",weapon_2:"Spear",guild_name:"Undercooked",player_name:"Ruthlesssssss",team:"Rheggie",kills:0,assists:14,damage_dealt:76046,damage_taken:1261591,healing:13537},
+  {rank:88,weapon_1:"Spear",weapon_2:"Longbow",guild_name:"JAILEDシ",player_name:"Levityy",team:"Arelite",kills:0,assists:13,damage_dealt:48671,damage_taken:822845,healing:10381},
+  {rank:89,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"JAILEDシ",player_name:"Lexaproツ",team:"Rheggie",kills:0,assists:12,damage_dealt:60217,damage_taken:1040681,healing:278572},
+  {rank:90,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"찬물",team:"Rheggie",kills:0,assists:12,damage_dealt:42770,damage_taken:573576,healing:8587},
+  {rank:91,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"PUSH",player_name:"Prozacツ",team:"Arelite",kills:0,assists:11,damage_dealt:170166,damage_taken:1073845,healing:18685},
+  {rank:92,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"JAILEDシ",player_name:"•enrique•",team:"Rheggie",kills:0,assists:9,damage_dealt:93941,damage_taken:603855,healing:1545153},
+  {rank:93,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"RheGGie",team:"Rheggie",kills:0,assists:9,damage_dealt:64060,damage_taken:1073614,healing:123330},
+  {rank:94,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"Riikuu",team:"Arelite",kills:0,assists:8,damage_dealt:68029,damage_taken:780838,healing:68919},
+  {rank:95,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"Udon",team:"Rheggie",kills:0,assists:6,damage_dealt:94861,damage_taken:920545,healing:1937182},
+  {rank:96,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"Sayaka",team:"Rheggie",kills:0,assists:5,damage_dealt:96541,damage_taken:980806,healing:158788}
+];
+
+// ── AR G2 ──
+const ar2=[
+  {rank:1,weapon_1:"Greatsword",weapon_2:"SnS",guild_name:"PUSH",player_name:"皇狼I",team:"Arelite",kills:51,assists:53,damage_dealt:4002489,damage_taken:649431,healing:0},
+  {rank:2,weapon_1:"Greatsword",weapon_2:"Dagger",guild_name:"Melancholy",player_name:"Vietnam",team:"Arelite",kills:46,assists:48,damage_dealt:1670121,damage_taken:1448964,healing:21346},
+  {rank:3,weapon_1:"Greatsword",weapon_2:"Dagger",guild_name:"RAшR",player_name:"AFKy",team:"Arelite",kills:44,assists:102,damage_dealt:3564294,damage_taken:427413,healing:25612},
+  {rank:4,weapon_1:"Greatsword",weapon_2:"Dagger",guild_name:"Melancholy",player_name:"天天天",team:"Arelite",kills:43,assists:40,damage_dealt:2106482,damage_taken:775538,healing:4657},
+  {rank:5,weapon_1:"Greatsword",weapon_2:"Dagger",guild_name:"Unhinged肉",player_name:"Delirax",team:"Arelite",kills:41,assists:117,damage_dealt:3579910,damage_taken:389763,healing:6924},
+  {rank:6,weapon_1:"Greatsword",weapon_2:"SnS",guild_name:"JAILEDシ",player_name:"McLovinッ",team:"Arelite",kills:41,assists:70,damage_dealt:3263305,damage_taken:966791,healing:0},
+  {rank:7,weapon_1:"Greatsword",weapon_2:"Dagger",guild_name:"Undercooked",player_name:"Pho",team:"Rheggie",kills:41,assists:65,damage_dealt:3922604,damage_taken:776525,healing:39552},
+  {rank:8,weapon_1:"Greatsword",weapon_2:"SnS",guild_name:"PUSH",player_name:"议员",team:"Arelite",kills:40,assists:43,damage_dealt:2062524,damage_taken:788007,healing:29074},
+  {rank:9,weapon_1:"Greatsword",weapon_2:"SnS",guild_name:"ICE",player_name:"CosmicBrisket",team:"Arelite",kills:37,assists:56,damage_dealt:2260237,damage_taken:657056,healing:22487},
+  {rank:10,weapon_1:"Greatsword",weapon_2:"SnS",guild_name:"PUSH",player_name:"RayPeat",team:"Rheggie",kills:35,assists:27,damage_dealt:1447415,damage_taken:1387370,healing:47617},
+  {rank:11,weapon_1:"Staff",weapon_2:"Wand",guild_name:"MILK°",player_name:"TazzZ悪",team:"Arelite",kills:32,assists:73,damage_dealt:2961335,damage_taken:1164398,healing:0},
+  {rank:12,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"IIIIII",team:"Rheggie",kills:30,assists:62,damage_dealt:3108458,damage_taken:876829,healing:11684},
+  {rank:13,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"TechnoDroid",team:"Rheggie",kills:29,assists:69,damage_dealt:2943011,damage_taken:1210676,healing:0},
+  {rank:14,weapon_1:"Staff",weapon_2:"Wand",guild_name:"Boba Tea",player_name:"豆犬",team:"sub",kills:29,assists:42,damage_dealt:2115231,damage_taken:1256803,healing:11492},
+  {rank:15,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"Bubble blowers",player_name:"Raitou",team:"Rheggie",kills:27,assists:16,damage_dealt:1113096,damage_taken:839397,healing:0},
+  {rank:16,weapon_1:"Staff",weapon_2:"Wand",guild_name:"JAILEDシ",player_name:"eeiv",team:"Arelite",kills:26,assists:55,damage_dealt:1976415,damage_taken:1071458,healing:13104},
+  {rank:17,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"Unhinged肉",player_name:"Drav ×",team:"Arelite",kills:26,assists:44,damage_dealt:1234460,damage_taken:455385,healing:0},
+  {rank:18,weapon_1:"SnS",weapon_2:"Wand",guild_name:"MILK°",player_name:"Ossenagon",team:"Arelite",kills:23,assists:59,damage_dealt:1937294,damage_taken:650195,healing:12819},
+  {rank:19,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"nightghost1",team:"Rheggie",kills:23,assists:54,damage_dealt:2694900,damage_taken:2631430,healing:18799},
+  {rank:20,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"Justin",team:"Rheggie",kills:22,assists:44,damage_dealt:2086846,damage_taken:1370656,healing:214414},
+  {rank:21,weapon_1:"Spear",weapon_2:"Crossbow",guild_name:"ICE",player_name:"fruitlooops",team:"Arelite",kills:21,assists:73,damage_dealt:3424354,damage_taken:864229,healing:63325},
+  {rank:22,weapon_1:"Spear",weapon_2:"Crossbow",guild_name:"Undercooked",player_name:"Wintrr",team:"Rheggie",kills:21,assists:43,damage_dealt:1433913,damage_taken:2193020,healing:25347},
+  {rank:23,weapon_1:"Spear",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"mars",team:"Rheggie",kills:21,assists:38,damage_dealt:1214329,damage_taken:1593007,healing:0},
+  {rank:24,weapon_1:"Spear",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"FairAngel尹",team:"Rheggie",kills:20,assists:17,damage_dealt:968868,damage_taken:1113948,healing:29412},
+  {rank:25,weapon_1:"Spear",weapon_2:"Dagger",guild_name:"Melancholy",player_name:"Sakki",team:"Arelite",kills:18,assists:35,damage_dealt:882488,damage_taken:1043462,healing:22084},
+  {rank:26,weapon_1:"Staff",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"ChunkyBruhdaツ",team:"Rheggie",kills:18,assists:31,damage_dealt:1770088,damage_taken:1081746,healing:0},
+  {rank:27,weapon_1:"Spear",weapon_2:"Dagger",guild_name:"Unhinged肉",player_name:"Xytosぺ",team:"Arelite",kills:18,assists:31,damage_dealt:1070742,damage_taken:551858,healing:0},
+  {rank:28,weapon_1:"Spear",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"xTheBurntPeanut",team:"Rheggie",kills:14,assists:36,damage_dealt:1507255,damage_taken:1378425,healing:14377},
+  {rank:29,weapon_1:"Spear",weapon_2:"Dagger",guild_name:"Undercooked",player_name:"Revioli",team:"Rheggie",kills:14,assists:19,damage_dealt:1074819,damage_taken:2008880,healing:78918},
+  {rank:30,weapon_1:"Spear",weapon_2:"Crossbow",guild_name:"Undercooked",player_name:"Paella",team:"Arelite",kills:7,assists:46,damage_dealt:1241691,damage_taken:1851629,healing:30596},
+  {rank:31,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"Ma Vontade",player_name:"Hitzッ",team:"Arelite",kills:7,assists:40,damage_dealt:1410480,damage_taken:884210,healing:15131},
+  {rank:32,weapon_1:"SnS",weapon_2:"Spear",guild_name:"Disregarded",player_name:"MrCantoni",team:"Arelite",kills:3,assists:31,damage_dealt:548543,damage_taken:700399,healing:23079},
+  {rank:33,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"Melancholy",player_name:"Kxle",team:"Arelite",kills:3,assists:4,damage_dealt:147975,damage_taken:231014,healing:2291},
+  {rank:34,weapon_1:"SnS",weapon_2:"Spear",guild_name:"Unhinged肉",player_name:"Pukei",team:"Arelite",kills:2,assists:15,damage_dealt:65871,damage_taken:452940,healing:18247},
+  {rank:35,weapon_1:"SnS",weapon_2:"Spear",guild_name:"Undercooked",player_name:"narlynar",team:"Arelite",kills:1,assists:72,damage_dealt:121796,damage_taken:995383,healing:1956479},
+  {rank:36,weapon_1:"Longbow",weapon_2:"Longbow",guild_name:"PUSH",player_name:"EgirlWaifu",team:"Arelite",kills:1,assists:64,damage_dealt:34713,damage_taken:382628,healing:1879833},
+  {rank:37,weapon_1:"SnS",weapon_2:"Spear",guild_name:"PUSH",player_name:"Moon乂",team:"Rheggie",kills:1,assists:45,damage_dealt:46355,damage_taken:285196,healing:27081},
+  {rank:38,weapon_1:"SnS",weapon_2:"Spear",guild_name:"Undercooked",player_name:"Mgmt",team:"Rheggie",kills:1,assists:44,damage_dealt:55656,damage_taken:509529,healing:1847958},
+  {rank:39,weapon_1:"SnS",weapon_2:"Spear",guild_name:"PUSH",player_name:"hammyjammy",team:"Arelite",kills:1,assists:44,damage_dealt:13273,damage_taken:396574,healing:372501},
+  {rank:40,weapon_1:"Greatsword",weapon_2:"Greatsword",guild_name:"JAILEDシ",player_name:"Fab",team:"Arelite",kills:1,assists:38,damage_dealt:30884,damage_taken:576922,healing:1249432},
+  {rank:41,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"Disregarded",player_name:"Akaru华",team:"Arelite",kills:1,assists:33,damage_dealt:100143,damage_taken:698732,healing:568397},
+  {rank:42,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"Melancholy",player_name:"McDo",team:"Arelite",kills:1,assists:31,damage_dealt:145649,damage_taken:575259,healing:61499},
+  {rank:43,weapon_1:"Longbow",weapon_2:"Greatsword",guild_name:"MILK°",player_name:"Dagnerus",team:"Arelite",kills:1,assists:28,damage_dealt:167293,damage_taken:731292,healing:41774},
+  {rank:44,weapon_1:"Longbow",weapon_2:"Spear",guild_name:"Undercooked",player_name:"Melee",team:"Arelite",kills:1,assists:15,damage_dealt:94145,damage_taken:1022845,healing:12779},
+  {rank:45,weapon_1:"SnS",weapon_2:"Wand",guild_name:"Undercooked",player_name:"萊扎",team:"sub",kills:0,assists:87,damage_dealt:4770,damage_taken:154889,healing:534288},
+  {rank:46,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"Nike",player_name:"Krippler",team:"sub",kills:0,assists:70,damage_dealt:52684,damage_taken:670019,healing:1576912},
+  {rank:47,weapon_1:"SnS",weapon_2:"Wand",guild_name:"Unhinged肉",player_name:"ChouxCreme",team:"Arelite",kills:0,assists:70,damage_dealt:25505,damage_taken:386875,healing:573182},
+  {rank:48,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"Unhinged肉",player_name:"Alexa",team:"Arelite",kills:0,assists:60,damage_dealt:35078,damage_taken:329213,healing:1013005},
+  {rank:49,weapon_1:"SnS",weapon_2:"Wand",guild_name:"ICE",player_name:"공상",team:"Arelite",kills:0,assists:58,damage_dealt:561,damage_taken:344525,healing:664916},
+  {rank:50,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"Disregarded",player_name:"Van",team:"Rheggie",kills:0,assists:56,damage_dealt:12591,damage_taken:337145,healing:1018457},
+  {rank:51,weapon_1:"Longbow",weapon_2:"Staff",guild_name:"JAILEDシ",player_name:"Koiv",team:"Arelite",kills:0,assists:51,damage_dealt:102932,damage_taken:503658,healing:238476},
+  {rank:52,weapon_1:"Longbow",weapon_2:"Staff",guild_name:"Ma Vontade",player_name:"Marruh",team:"Arelite",kills:0,assists:50,damage_dealt:39523,damage_taken:347800,healing:1522594},
+  {rank:53,weapon_1:"SnS",weapon_2:"Wand",guild_name:"Boba Tea",player_name:"요마마",team:"sub",kills:0,assists:50,damage_dealt:739,damage_taken:275915,healing:922238},
+  {rank:54,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"PUSH",player_name:"Franks",team:"Arelite",kills:0,assists:49,damage_dealt:69791,damage_taken:1620003,healing:861385},
+  {rank:55,weapon_1:"SnS",weapon_2:"Wand",guild_name:"ICE",player_name:"NotTheHealer火",team:"Rheggie",kills:0,assists:47,damage_dealt:32496,damage_taken:496923,healing:560935},
+  {rank:56,weapon_1:"SnS",weapon_2:"Greatsword",guild_name:"PUSH",player_name:"Mostley",team:"Arelite",kills:0,assists:40,damage_dealt:39432,damage_taken:725728,healing:1150224},
+  {rank:57,weapon_1:"SnS",weapon_2:"Wand",guild_name:"JAILEDシ",player_name:"Trazodoneツ",team:"Rheggie",kills:0,assists:37,damage_dealt:27195,damage_taken:166902,healing:393549},
+  {rank:58,weapon_1:"SnS",weapon_2:"Wand",guild_name:"PUSH",player_name:"6",team:"Arelite",kills:0,assists:37,damage_dealt:23631,damage_taken:332036,healing:503817},
+  {rank:59,weapon_1:"SnS",weapon_2:"Wand",guild_name:"PUSH",player_name:"ReinaKertia",team:"Arelite",kills:0,assists:37,damage_dealt:11151,damage_taken:148934,healing:594082},
+  {rank:60,weapon_1:"SnS",weapon_2:"Wand",guild_name:"Undercooked",player_name:"aquillo寶",team:"Arelite",kills:0,assists:37,damage_dealt:7191,damage_taken:434242,healing:295729},
+  {rank:61,weapon_1:"Longbow",weapon_2:"Staff",guild_name:"JAILEDシ",player_name:"xSouless",team:"Rheggie",kills:0,assists:35,damage_dealt:42084,damage_taken:622098,healing:3495536},
+  {rank:62,weapon_1:"Longbow",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"이쁘니",team:"Rheggie",kills:0,assists:35,damage_dealt:6919,damage_taken:243910,healing:482115},
+  {rank:63,weapon_1:"Longbow",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"Greeto",team:"Rheggie",kills:0,assists:34,damage_dealt:52885,damage_taken:460177,healing:2038985},
+  {rank:64,weapon_1:"Longbow",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"Dioxin",team:"Rheggie",kills:0,assists:30,damage_dealt:29166,damage_taken:625026,healing:1549485},
+  {rank:65,weapon_1:"SnS",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"Spydur",team:"Rheggie",kills:0,assists:30,damage_dealt:7517,damage_taken:603658,healing:1048827},
+  {rank:66,weapon_1:"Longbow",weapon_2:"Wand",guild_name:"PUSH",player_name:"apgonzo",team:"Arelite",kills:0,assists:29,damage_dealt:57218,damage_taken:472128,healing:2258599},
+  {rank:67,weapon_1:"SnS",weapon_2:"Dagger",guild_name:"Undercooked",player_name:"cyclingpig",team:"Rheggie",kills:0,assists:29,damage_dealt:2792,damage_taken:242518,healing:293217},
+  {rank:68,weapon_1:"Longbow",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"Jalinss",team:"Rheggie",kills:0,assists:28,damage_dealt:59761,damage_taken:444342,healing:2402520},
+  {rank:69,weapon_1:"Longbow",weapon_2:"Dagger",guild_name:"Bubble blowers",player_name:"Zyrwolf",team:"Rheggie",kills:0,assists:28,damage_dealt:51178,damage_taken:1084405,healing:1820573},
+  {rank:70,weapon_1:"SnS",weapon_2:"Dagger",guild_name:"JAILEDシ",player_name:"思道",team:"Rheggie",kills:0,assists:27,damage_dealt:14352,damage_taken:373850,healing:649909},
+  {rank:71,weapon_1:"Staff",weapon_2:"SnS",guild_name:"ICE",player_name:"MDM",team:"Arelite",kills:0,assists:26,damage_dealt:23438,damage_taken:295846,healing:911728},
+  {rank:72,weapon_1:"Staff",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"Keppy",team:"Arelite",kills:0,assists:24,damage_dealt:192335,damage_taken:928252,healing:921901},
+  {rank:73,weapon_1:"Staff",weapon_2:"Wand",guild_name:"JAILEDシ",player_name:"Forrest",team:"Rheggie",kills:0,assists:24,damage_dealt:61646,damage_taken:285123,healing:8619},
+  {rank:74,weapon_1:"Staff",weapon_2:"Wand",guild_name:"PUSH",player_name:"Bladurken",team:"Arelite",kills:0,assists:23,damage_dealt:60677,damage_taken:506946,healing:7387},
+  {rank:75,weapon_1:"Staff",weapon_2:"Wand",guild_name:"Unhinged肉",player_name:"MEW俄",team:"Arelite",kills:0,assists:21,damage_dealt:41383,damage_taken:306856,healing:448},
+  {rank:76,weapon_1:"Staff",weapon_2:"Wand",guild_name:"xRTPx",player_name:"awsmhhh",team:"Arelite",kills:0,assists:20,damage_dealt:16792,damage_taken:346964,healing:34948},
+  {rank:77,weapon_1:"Staff",weapon_2:"SnS",guild_name:"Unhinged肉",player_name:"Plumb3rcrack",team:"Rheggie",kills:0,assists:19,damage_dealt:4832,damage_taken:364979,healing:573433},
+  {rank:78,weapon_1:"Staff",weapon_2:"Wand",guild_name:"Undercooked",player_name:"Turnip",team:"Rheggie",kills:0,assists:18,damage_dealt:33341,damage_taken:288343,healing:31211},
+  {rank:79,weapon_1:"Dagger",weapon_2:"Wand",guild_name:"Undercooked",player_name:"Picklesnaus",team:"Rheggie",kills:0,assists:17,damage_dealt:122281,damage_taken:492328,healing:46280},
+  {rank:80,weapon_1:"Staff",weapon_2:"Wand",guild_name:"JAILEDシ",player_name:"Clearedメ",team:"Rheggie",kills:0,assists:16,damage_dealt:144141,damage_taken:1081965,healing:88407},
+  {rank:81,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"PUSH",player_name:"RedCamper",team:"Rheggie",kills:0,assists:13,damage_dealt:109419,damage_taken:1444002,healing:3548},
+  {rank:82,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"JAILEDシ",player_name:"Lexaproツ",team:"Rheggie",kills:0,assists:13,damage_dealt:66205,damage_taken:1083244,healing:332143},
+  {rank:83,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"PUSH",player_name:"Prozacツ",team:"Arelite",kills:0,assists:12,damage_dealt:144350,damage_taken:673953,healing:17503},
+  {rank:84,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"RheGGie",team:"Rheggie",kills:0,assists:12,damage_dealt:46091,damage_taken:896419,healing:99077},
+  {rank:85,weapon_1:"Spear",weapon_2:"Longbow",guild_name:"JAILEDシ",player_name:"Levityy",team:"Arelite",kills:0,assists:11,damage_dealt:25628,damage_taken:397265,healing:6710},
+  {rank:86,weapon_1:"Dagger",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"ShiFood",team:"Arelite",kills:0,assists:9,damage_dealt:89473,damage_taken:327364,healing:1568321},
+  {rank:87,weapon_1:"SnS",weapon_2:"Spear",guild_name:"Undercooked",player_name:"Ruthlesssssss",team:"Rheggie",kills:0,assists:9,damage_dealt:50758,damage_taken:480805,healing:13027},
+  {rank:88,weapon_1:"SnS",weapon_2:"Spear",guild_name:"Undercooked",player_name:"찬물",team:"Rheggie",kills:0,assists:8,damage_dealt:36152,damage_taken:688511,healing:19138},
+  {rank:89,weapon_1:"Longbow",weapon_2:"Staff",guild_name:"JAILEDシ",player_name:"enrique",team:"Rheggie",kills:0,assists:7,damage_dealt:120918,damage_taken:509438,healing:1178755},
+  {rank:90,weapon_1:"SnS",weapon_2:"Spear",guild_name:"Undercooked",player_name:"Udon",team:"Rheggie",kills:0,assists:6,damage_dealt:108876,damage_taken:886557,healing:1465743},
+  {rank:91,weapon_1:"SnS",weapon_2:"Longbow",guild_name:"Undercooked",player_name:"Riikuu",team:"Arelite",kills:0,assists:6,damage_dealt:39346,damage_taken:543661,healing:67620},
+  {rank:92,weapon_1:"SnS",weapon_2:"Spear",guild_name:"Unhinged肉",player_name:"NWGhost",team:"Arelite",kills:0,assists:6,damage_dealt:33653,damage_taken:602887,healing:27340},
+  {rank:93,weapon_1:"SnS",weapon_2:"Spear",guild_name:"JAILEDシ",player_name:"Yuzurain",team:"Rheggie",kills:0,assists:5,damage_dealt:40680,damage_taken:709306,healing:112547},
+  {rank:94,weapon_1:"SnS",weapon_2:"Spear",guild_name:"JAILEDシ",player_name:"ADub187",team:"Rheggie",kills:0,assists:5,damage_dealt:38070,damage_taken:562678,healing:42649},
+  {rank:95,weapon_1:"SnS",weapon_2:"Spear",guild_name:"JAILEDシ",player_name:"Jendryx吉",team:"Rheggie",kills:0,assists:4,damage_dealt:227258,damage_taken:734571,healing:22086},
+  {rank:96,weapon_1:"SnS",weapon_2:"Spear",guild_name:"Undercooked",player_name:"Sayaka",team:"Rheggie",kills:0,assists:4,damage_dealt:44541,damage_taken:550782,healing:129642}
+];
+
+buildTableByTeam('ar1-arelite', ar1, 'Arelite');
+buildTableByTeam('ar1-rheggie', ar1, 'Rheggie');
+buildTableByTeam('ar2-arelite', ar2, 'Arelite');
+buildTableByTeam('ar2-rheggie', ar2, 'Rheggie');
+
 </script>
 </body>
 </html>
